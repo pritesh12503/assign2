@@ -8,5 +8,5 @@ int main()
   printf("square of the number is :%d", n * n);
   // bugfix
 
-  return 0;
+  return 0; // change in main
 }
