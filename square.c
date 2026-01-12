@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main()
 {
-  int n;
+  int n; // main
   printf("Enter an integer: ");
   scanf("%d", &n);
 
