@@ -6,6 +6,7 @@ int main()
   scanf("%d", &n);
 
   printf("square of the number is :%d", n * n);
+  // bugfix
 
   return 0;
 }
